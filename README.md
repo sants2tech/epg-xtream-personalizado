@@ -11,7 +11,7 @@ Este repositório gera e publica diariamente um XMLTV compatível com a **Kamufl
 5. A associação externa prioriza IDs e nomes exatos. Também normaliza prefixos genéricos de rede (Globo, RecordTV, SBT, TV) para reconhecer afiliadas regionais, preservando o nome da afiliada e a localidade para evitar misturar praças. Correspondências aproximadas usam um limite alto e exigem diferença suficiente para evitar atribuições duvidosas.
 6. Gera `public/epg.xml` com os IDs originais dos canais da KamuflaTV e publica os relatórios de cobertura.
 
-A programação do provedor tem prioridade. As fontes complementares só preenchem canais que ainda não receberam programação, evitando substituir a grade principal por outra fonte. Quando todas as fontes e a EPG anterior não oferecem dados para um canal, o gerador cria blocos horários identificados como **Programação contínua**. Esses blocos mantêm o canal na grade, mas não fingem ser uma programação real da emissora. Se uma fonte falhar temporariamente, o gerador também reaproveita programas da EPG anterior que ainda estejam dentro da janela de validade, preenchendo apenas os horários que não se sobreponham aos dados novos. Assim, os horários atualizados têm prioridade e a programação antiga não é descartada quando ainda pode completar lacunas.
+A programação real do provedor tem prioridade. As fontes complementares só preenchem canais que ainda não receberam programação, evitando substituir a grade principal por outra fonte. Registros como **No Data**, **No Programmes**, **Programação contínua** e outros títulos de preenchimento são descartados: eles não contam como cobertura e não bloqueiam a tentativa de consultar o EPG curto Xtream. Quando nenhuma fonte oferece dados reais, o canal permanece explicitamente sem EPG; o gerador não inventa títulos ou horários.
 
 ## Proteção contra perda de cobertura
 
@@ -31,7 +31,7 @@ Não coloque credenciais no código, no XMLTV ou em arquivos públicos.
 
 ## Atualização automática
 
-O GitHub Actions executa diariamente às **06:20 UTC (03:20 em Brasília)**. Também é possível iniciar uma execução manual em **Actions → Atualizar EPG Xtream → Run workflow**.
+O GitHub Actions executa diariamente às **06:20 UTC (03:20 em Brasília)**. O XMLTV do provedor é solicitado com `prev_days=1` e `next_days=3`, cobrindo ontem, hoje e os dois próximos dias. Também é possível iniciar uma execução manual em **Actions → Atualizar EPG Xtream → Run workflow**.
 
 O processo publica:
 - `public/epg.xml`: guia XMLTV usado pela KamuflaTV;
@@ -69,7 +69,7 @@ python src/gerar_epg.py
 
 ## Fonte adicional de EPG regional
 
-A geração consulta também o feed XMLTV Brasil do FreeEPG (`https://free-epg.de/api/epg/br.xml.gz`), que publica grades para centenas de canais e inclui afiliadas regionais, como EPTV Sul de Minas, InterTV Grande Minas, RecordTV Minas, RecordTV Goiás, RPC TV, RBS TV, NSC TV e SBT regionais. O gerador normaliza variações de nomes e qualidade (HD/FHD), mantendo a identificação da rede e da localidade para evitar cruzar afiliadas de regiões diferentes.
+A geração consulta também o feed XMLTV Brasil do FreeEPG (`https://free-epg.de/api/epg/br.xml.gz`), guias IPTV-EPG.org, IPTV-ORG (MeuGuia e Claro), BrazilTVEPG (Claro TV+, Vivo Play, Globoplay, Pluto TV, +SBT, XSports e seleção EPG Brasil), EPG Share, epg.pw, rootcoder, systemof e IPTV-com. O gerador normaliza variações de nomes e qualidade (HD/FHD), mantendo a identificação da rede e da localidade para evitar cruzar afiliadas de regiões diferentes.
 
 A associação regional é feita pelo nome/identidade da emissora; quando a fonte não oferece uma grade correspondente, o canal permanece identificado como sem EPG real e recebe o marcador de programação contínua, sem inventar programas.
 

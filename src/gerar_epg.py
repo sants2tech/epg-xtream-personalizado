@@ -87,6 +87,27 @@ def normalize(value):
     return re.sub(r"[^a-z0-9]+", "", value)
 
 
+PLACEHOLDER_TITLES = {
+    normalize(title) for title in (
+        "No Data", "No Data Available", "No Programme", "No Programmes",
+        "No Program", "No Programs", "No Information", "No Information Available",
+        "No Programme Information", "No Program Information", "No Schedule",
+        "Sem Dados", "Sem Informação", "Sem Programação", "Sem Grade",
+        "Programação Contínua", "Programação Não Disponível", "Grade Indisponível",
+        "EPG Não Disponível", "Não Informado", "Não Disponível",
+        "TBA", "TBC", "Unknown", "N/A", "-- [ no programmes ] --",
+    )
+}
+
+
+def is_placeholder_title(value):
+    return normalize(value) in PLACEHOLDER_TITLES or not normalize(value)
+
+
+def is_placeholder_programme(programme):
+    return is_placeholder_title(programme.findtext("title") or "")
+
+
 def xtream_get(session, base, username, password, **params):
     return session.get(
         f"{base}/player_api.php",
@@ -672,6 +693,10 @@ def main():
 
     for programme in source_programmes:
 
+        # Registros vazios/placeholder não contam como cobertura e não bloqueiam o fallback Xtream.
+        if is_placeholder_programme(programme):
+            continue
+
         source_id = str(
             programme.get("channel", "")
         ).strip()
@@ -763,6 +788,8 @@ def main():
 
             source_added = 0
             for programme in external_programmes:
+                if is_placeholder_programme(programme):
+                    continue
                 source_id = str(programme.get("channel", "")).strip()
                 target_ids = external_map.get(source_id, [])
 
@@ -937,13 +964,11 @@ def main():
                             }
                         )
 
-                        add_text(
-                            programme,
-                            "title",
-                            item.get("title")
-                            or item.get("name")
-                            or "Programação"
-                        )
+                        title = item.get("title") or item.get("name") or ""
+                        if is_placeholder_title(title):
+                            continue
+
+                        add_text(programme, "title", title)
 
                         description = (
                             item.get("description")

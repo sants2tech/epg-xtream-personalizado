@@ -1,6 +1,4 @@
-
-name: Atualizar EPG Stremio
-# A rotina lê somente o catálogo Stremio e associa a programação das fontes XMLTV públicas.
+name: Atualizar EPG KamuflaTV
 
 "on":
   push:
@@ -8,11 +6,10 @@ name: Atualizar EPG Stremio
     paths:
       - "src/**"
       - "config.json"
-      - "biblioteca_aliases.json"
+      - "mapeamento_manual.json"
       - ".github/workflows/**"
   workflow_dispatch:
   schedule:
-    # Todos os dias às 06:20 UTC (03:20 no horário de Brasília).
     - cron: "20 6 * * *"
 
 permissions:
@@ -25,44 +22,33 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-
+    timeout-minutes: 25
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
-
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-
       - name: Instalar dependências
         run: pip install -r requirements.txt
-
-      - name: Gerar EPG somente dos canais Stremio
+      - name: Gerar EPG dos canais Xtream do KamuflaTV
+        env:
+          XTREAM_BASE_URL: ${{ secrets.XTREAM_BASE_URL }}
+          XTREAM_USERNAME: ${{ secrets.XTREAM_USERNAME }}
+          XTREAM_PASSWORD: ${{ secrets.XTREAM_PASSWORD }}
         run: python src/gerar_epg.py
-
       - name: Publicar EPG e relatórios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add public/epg.xml
-          git add public/epg-stremio.json
-          git add public/banco_canais.json
-          git add public/biblioteca_canais.json
-          git add public/canais_com_epg.csv
-          git add public/canais_sem_epg.csv
-          git add public/canais_xmltv_disponiveis.csv
-          git add public/canais_sem_grade_real.csv
-
+          git add public/epg.xml public/epg-stremio.json
+          git add public/canais_com_epg.csv public/canais_sem_epg.csv public/canais_xmltv_disponiveis.csv
           if git diff --cached --quiet; then
             echo "EPG e relatórios sem alterações."
           else
-            git commit -m "Atualiza EPG e relatórios de canais"
-            # Integra commits feitos enquanto a geração estava em andamento.
-            # Tenta novamente para evitar perder a EPG quando outro commit chega primeiro.
+            git commit -m "Atualiza EPG Xtream do KamuflaTV"
             for tentativa in 1 2 3 4 5; do
               git fetch origin main
               git rebase -X theirs origin/main

@@ -452,6 +452,30 @@ def main():
             if stream_id not in name_to_channels[norm]:
                 name_to_channels[norm].append(stream_id)
 
+    # Aliases explícitos configurados por canal; ajudam a casar nomes de guias
+    # públicos sem fazer fuzzy global entre afiliadas regionais.
+    configured_aliases = 0
+    for canonical_name, alias_config in CONFIG.get("channel_alias_library", {}).items():
+        target_ids = list(name_to_channels.get(normalize(canonical_name), []))
+        if not target_ids or not isinstance(alias_config, dict):
+            continue
+        for alias in alias_config.get("aliases", []):
+            alias_norm = normalize(alias)
+            if not alias_norm:
+                continue
+            for target_id in target_ids:
+                if target_id not in name_to_channels[alias_norm]:
+                    name_to_channels[alias_norm].append(target_id)
+                    configured_aliases += 1
+        for preferred_id in alias_config.get("preferred_epg_ids", []):
+            for target_id in target_ids:
+                add_mapping(id_to_channels, preferred_id, target_id)
+
+    print(
+        f"Aliases explícitos configurados: {configured_aliases}",
+        flush=True
+    )
+
     # --------------------------------------------------
     # BAIXAR XMLTV ORIGINAL
     # --------------------------------------------------

@@ -1,6 +1,6 @@
 {
   "request_timeout_seconds": 75,
-  "prev_days": 2,
+  "prev_days": 1,
   "next_days": 3,
   "fallback_short_epg": true,
   "max_programmes_per_channel": 100,
@@ -14,6 +14,18 @@
     {
       "name": "IPTV-EPG.org Brasil",
       "url": "https://iptv-epg.org/files/epg-br.xml"
+    },
+    {
+      "name": "IPTV-com EPG Brasil",
+      "url": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
+    },
+    {
+      "name": "IPTV-ORG Claro Brasil",
+      "url": "https://iptv-org.github.io/epg/guides/br/claro.com.br.epg.xml.gz"
+    },
+    {
+      "name": "IPTV-ORG MeuGuia Brasil",
+      "url": "https://iptv-org.github.io/epg/guides/br/meuguia.tv.epg.xml.gz"
     },
     {
       "name": "Claro TV+",

@@ -1,0 +1,86 @@
+{
+  "request_timeout_seconds": 75,
+  "prev_days": 2,
+  "next_days": 3,
+  "fallback_short_epg": true,
+  "max_programmes_per_channel": 100,
+  "max_fallback_channels_per_run": 1500,
+  "fallback_workers": 8,
+  "external_xmltv_sources": [
+    {
+      "name": "FreeEPG Brasil (828 canais, incluindo afiliadas regionais)",
+      "url": "https://free-epg.de/api/epg/br.xml.gz"
+    },
+    {
+      "name": "IPTV-EPG.org Brasil",
+      "url": "https://iptv-epg.org/files/epg-br.xml"
+    },
+    {
+      "name": "Claro TV+",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml"
+    },
+    {
+      "name": "Vivo Play",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/vivoplay.xml"
+    },
+    {
+      "name": "Globoplay",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/globo.xml"
+    },
+    {
+      "name": "Pluto TV",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/plutotv.xml"
+    },
+    {
+      "name": "+SBT",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/maissbt.xml"
+    },
+    {
+      "name": "EPG Brasil selecionado",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml"
+    },
+    {
+      "name": "XSports",
+      "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/xsports.xml"
+    },
+    {
+      "name": "EPG Brasil IPTV-ORG mi.tv",
+      "url": "https://iptv-org.github.io/epg/guides/br/mi.tv.epg.xml"
+    },
+    {
+      "name": "EPG Brasil epg.pw",
+      "url": "https://epg.pw/xmltv/epg_BR.xml"
+    },
+    {
+      "name": "EPG Brasil rootcoder",
+      "url": "https://raw.githubusercontent.com/rootcoder/epgtv/main/guide.xml.gz"
+    },
+    {
+      "name": "EPG Brasil systemof",
+      "url": "https://raw.githubusercontent.com/systemof/EPG/master/guide.xml.gz"
+    },
+    {
+      "name": "EPG Share Brasil",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz"
+    }
+  ],
+  "external_fuzzy_threshold": 0.93,
+  "channel_alias_library": {
+    "Globo Minas": {
+      "aliases": [
+        "TV Globo Minas",
+        "Globo MG",
+        "Globo Minas HD",
+        "Globo Minas FHD",
+        "TV Globo MG",
+        "Globo Belo Horizonte",
+        "Globo BH",
+        "TVGloboMinas.br"
+      ],
+      "preferred_epg_ids": [
+        "TVGloboMinas.br",
+        "Globo Minas"
+      ]
+    }
+  }
+}

@@ -16,10 +16,6 @@
       "url": "https://iptv-epg.org/files/epg-br.xml"
     },
     {
-      "name": "IPTV-com EPG Brasil",
-      "url": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
-    },
-    {
       "name": "IPTV-ORG Claro Brasil",
       "url": "https://iptv-org.github.io/epg/guides/br/claro.com.br.epg.xml.gz"
     },
@@ -54,10 +50,6 @@
     {
       "name": "XSports",
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/xsports.xml"
-    },
-    {
-      "name": "EPG Brasil IPTV-ORG mi.tv",
-      "url": "https://iptv-org.github.io/epg/guides/br/mi.tv.epg.xml"
     },
     {
       "name": "EPG Brasil epg.pw",

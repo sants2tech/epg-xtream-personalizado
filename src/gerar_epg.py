@@ -64,7 +64,9 @@ def request_bytes(session, url, params):
 
 
 def normalize(value):
-    value = unicodedata.normalize("NFKD", str(value or ""))
+    # Remove sufixos de cópia/sinal antes do NFKD, que converteria ¹²³ em 123.
+    value = str(value or "").replace("¹", " ").replace("²", " ").replace("³", " ")
+    value = unicodedata.normalize("NFKD", value)
     value = "".join(
         c for c in value
         if not unicodedata.combining(c)
@@ -78,8 +80,9 @@ def normalize(value):
         value
     )
 
+    # Qualidade e codecs não identificam uma emissora diferente.
     value = re.sub(
-        r"\b(hd|fhd|uhd|4k|sd|br|brasil)\b",
+        r"\b(hd|fhd|uhd|4k|sd|br|brasil|h\s*[.-]?\s*265|hevc|h\s*[.-]?\s*264|avc)\b",
         " ",
         value
     )

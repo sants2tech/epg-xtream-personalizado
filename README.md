@@ -1,25 +1,25 @@
 # EPG Xtream Personalizado — KamuflaTV
 
-Este repositório gera e publica diariamente um XMLTV compatível com a **KamuflaTV**.
+Este repositório gera e publica diariamente uma grade XMLTV a partir da lista ao vivo Xtream usada pela KamuflaTV.
 
 ## Como funciona
 
-1. O gerador autentica na mesma fonte Xtream usada pela área de canais ao vivo da KamuflaTV.
-2. Consulta novamente `get_live_streams` em cada execução. Canais adicionados ou removidos na fonte são refletidos automaticamente.
-3. Usa primeiro o XMLTV disponibilizado pelo próprio provedor, associando os IDs ao `stream_id` dos canais.
-4. Para canais ainda sem programação, consulta fontes complementares: IPTV-EPG.org, IPTV-ORG/mi.tv, epg.pw, rootcoder, systemof, EPG Share Brasil, Claro TV+, Vivo Play, Globoplay, Pluto TV, +SBT, uma seleção EPG Brasil e XSports.
-5. A associação externa prioriza IDs e nomes exatos. Também normaliza prefixos genéricos de rede (Globo, RecordTV, SBT, TV) para reconhecer afiliadas regionais, preservando o nome da afiliada e a localidade para evitar misturar praças. Correspondências aproximadas usam um limite alto e exigem diferença suficiente para evitar atribuições duvidosas.
-6. Gera `public/epg.xml` com os IDs originais dos canais da KamuflaTV e publica os relatórios de cobertura.
+1. O gerador consulta novamente `get_live_streams` a cada execução e acompanha os IDs atuais dos canais.
+2. Usa primeiro a programação XMLTV do provedor, associando os registros ao `stream_id` Xtream.
+3. Para canais ainda sem grade, consulta fontes XMLTV complementares: FreeEPG Brasil, IPTV-EPG.org, IPTV-ORG MeuGuia e Claro, BrazilTVEPG (Claro TV+, Vivo Play, Globoplay, Pluto TV, +SBT, XSports e seleção EPG Brasil), EPG Share, epg.pw, rootcoder e systemof.
+4. Aplica aliases e IDs XMLTV preferenciais configurados em `config.json` por meio de `channel_alias_library`, sem fuzzy global entre afiliadas regionais.
+5. Consulta o EPG curto Xtream para canais que continuam sem programação após as fontes XMLTV.
+6. Gera `public/epg.xml`, `public/epg-stremio.json` e relatórios de cobertura.
 
-A programação real do provedor tem prioridade. As fontes complementares só preenchem canais que ainda não receberam programação, evitando substituir a grade principal por outra fonte. Registros como **No Data**, **No Programmes**, **Programação contínua** e outros títulos de preenchimento são descartados: eles não contam como cobertura e não bloqueiam a tentativa de consultar o EPG curto Xtream. Quando nenhuma fonte oferece dados reais, o canal permanece explicitamente sem EPG; o gerador não inventa títulos ou horários.
+Registros como **No Data**, **No Programmes**, **Programação contínua** e títulos equivalentes são descartados: não contam como cobertura e não bloqueiam a tentativa de fallback. Se nenhuma fonte oferece dados reais, o canal permanece identificado como sem EPG. O gerador não inventa títulos nem horários.
 
-## Proteção contra perda de cobertura
+## Janela de programação
 
-Antes de publicar, o gerador compara a nova EPG com a última versão válida. Se a nova geração tiver simultaneamente menos canais cobertos e menos programas, ela é descartada e o XMLTV anterior é mantido. Isso evita que uma falha ou redução temporária na fonte apague uma grade melhor.
+O XMLTV é solicitado com `prev_days=1` e `next_days=3`, cobrindo **ontem, hoje, amanhã e depois de amanhã**. O workflow atualiza a grade diariamente às **06:20 UTC (03:20 em Brasília)**. A KamuflaTV sincroniza o snapshot local às **05:00 (horário de Brasília)**.
 
 ## Secrets necessários
 
-Em **Settings → Secrets and variables → Actions**, mantenha estes três secrets apontando para a mesma conta/catálogo de canais ao vivo usada pela KamuflaTV:
+Em **Settings → Secrets and variables → Actions**, mantenha estes três secrets apontando para a mesma conta Xtream usada pela KamuflaTV:
 
 | Secret | Conteúdo |
 |---|---|
@@ -29,32 +29,34 @@ Em **Settings → Secrets and variables → Actions**, mantenha estes três secr
 
 Não coloque credenciais no código, no XMLTV ou em arquivos públicos.
 
-## Atualização automática
+## Arquivos publicados
 
-O GitHub Actions executa diariamente às **06:20 UTC (03:20 em Brasília)**. O XMLTV do provedor é solicitado com `prev_days=1` e `next_days=3`, cobrindo ontem, hoje e os dois próximos dias. Também é possível iniciar uma execução manual em **Actions → Atualizar EPG Xtream → Run workflow**.
-
-O processo publica:
-- `public/epg.xml`: guia XMLTV usado pela KamuflaTV;
-- `public/canais_com_epg.csv`: canais com programação;
-- `public/canais_sem_epg.csv`: canais ainda sem programação;
+- `public/epg.xml`: guia XMLTV.
+- `public/epg-stremio.json`: índice leve por ID Xtream, usado pela KamuflaTV.
+- `public/canais_com_epg.csv`: canais com programação.
+- `public/canais_sem_epg.csv`: canais sem programação real.
 - `public/canais_xmltv_disponiveis.csv`: IDs e nomes XMLTV encontrados no provedor.
 
-## URL fixa para a KamuflaTV
+## Limitações de cobertura
 
-A KamuflaTV já está configurada para consumir este endereço:
+A cobertura depende de a emissora, o provedor ou uma fonte XMLTV publicar horários reais. Parte da lista ao vivo pode conter rádios, transmissões de eventos, canais temporários ou canais temáticos 24h sem uma grade oficial; esses itens podem continuar sem EPG. Os relatórios identificam esses canais em vez de apresentar horários inventados.
+
+Fontes complementares independentes podem alterar disponibilidade e conteúdo:
+- [BrazilTVEPG](https://github.com/limaalef/BrazilTVEPG)
+- [IPTV-EPG.org](https://iptv-epg.org/guides)
+- [IPTV-ORG EPG](https://github.com/iptv-org/epg)
+
+## Integração com a KamuflaTV
+
+A aplicação consome o XMLTV em:
 
 `https://raw.githubusercontent.com/sants2tech/epg-xtream-personalizado/main/public/epg.xml`
 
-O link não muda quando o arquivo é atualizado. Basta o aplicativo carregar novamente o XMLTV.
+O snapshot leve é publicado em:
 
-## Cobertura e limitações
+`https://raw.githubusercontent.com/sants2tech/epg-xtream-personalizado/main/public/epg-stremio.json`
 
-Quando uma fonte não publica a grade real de um canal, o aplicativo recebe blocos identificados como **Programação contínua**. A programação real e a continuidade ficam separadas nos relatórios; os blocos de continuidade não representam horários oficiais da emissora. Para canais regionais, o gerador tenta reconhecer a afiliada e a localidade antes de associar a grade, evitando usar automaticamente a programação de outra praça.
-
-As fontes complementares são projetos independentes e podem alterar disponibilidade, conteúdo ou frequência de atualização. Consulte os repositórios originais:
-- [BrazilTVEPG](https://github.com/limaalef/BrazilTVEPG)
-- [IPTV-EPG.org](https://iptv-epg.org/guides)
-- [IPTV-com EPG](https://github.com/iptv-com/epg)
+A biblioteca de identidade usada pelo site é regenerada no próprio repositório `sants2tech/kamuflatv`, a partir dos IDs e nomes atuais do feed Xtream. Ela não reutiliza o antigo catálogo FrostStream.
 
 ## Diagnóstico local
 
@@ -65,16 +67,3 @@ export XTREAM_USERNAME='seu_usuario'
 export XTREAM_PASSWORD='sua_senha'
 python src/gerar_epg.py
 ```
-
-
-## Fonte adicional de EPG regional
-
-A geração consulta também o feed XMLTV Brasil do FreeEPG (`https://free-epg.de/api/epg/br.xml.gz`), guias IPTV-EPG.org, IPTV-ORG (MeuGuia e Claro), BrazilTVEPG (Claro TV+, Vivo Play, Globoplay, Pluto TV, +SBT, XSports e seleção EPG Brasil), EPG Share, epg.pw, rootcoder e systemof. O gerador normaliza variações de nomes e qualidade (HD/FHD), mantendo a identificação da rede e da localidade para evitar cruzar afiliadas de regiões diferentes.
-
-A associação regional é feita pelo nome/identidade da emissora; quando a fonte não oferece uma grade correspondente, o canal permanece identificado como sem EPG real e recebe o marcador de programação contínua, sem inventar programas.
-
-## Biblioteca de identidade dos canais
-
-A `public/biblioteca_canais.json` é o índice oficial de identidade usado pela KamuflaTV. Cada registro conserva o ID do catálogo em `id`/`epg_id`, o nome canônico, aliases e os campos de auditoria `epg_source_ids`, `epg_source_names`, `epg_match_methods` e `coverage_source`. A regra é determinística: ID primeiro, alias/região exatos depois e fuzzy apenas quando inequívoco. Assim, `Globo Minas`, `TV Globo Minas`, `Globo MG`, `Globo BH` e `TVGloboMinas.br` apontam para a mesma identidade regional, sem herdar a programação de outra praça.
-
-`coverage_source=xmltv_source` significa que a associação foi encontrada na execução atual em uma fonte XMLTV configurada. `coverage_source=previous_valid_epg` significa que a grade foi preservada porque a fonte falhou ou não a publicou nesta execução; ela é exibida para manter continuidade, mas não é apresentada como uma nova correspondência verificada.

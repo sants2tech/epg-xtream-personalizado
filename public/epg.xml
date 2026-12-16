@@ -248719,34 +248719,33 @@
     <title>Flash, o Aventureiro ║ Temporada 1 Episódio 19 - Suricato</title>
     <desc>Flash tenta descobrir qual é o pequeno animal que parece muito esperto e está sempre atento.</desc>
   </programme>
-  <programme start="20261214211000 -0300" stop="20261214213500 -0300" channel="35225">
-    <title>Quem Dá Mais?</title>
-    <desc>S14 E1 — Você Pode Guardar um Cavalo no Armário?
-Barry e Kenny aparecem a bordo de um veículo de combustível alternativo; Lisa faz o possível para quebrar a maldição do armário e Ivy encontra algumas denominações curiosas.</desc>
+  <programme start="20261215141500 -0300" stop="20261215144000 -0300" channel="35225">
+    <title>Polícia em Ação</title>
+    <desc>S3 E13 — Temporada 3 Episódio 13
+Disputa com um AR na Carolina do Sul; maconha encontrada na Flórida.</desc>
   </programme>
-  <programme start="20261214230000 -0300" stop="20261215020000 -0300" channel="1139277">
-    <title>New England Patriots x Buffalo Bills - NFL : New England Patriots x Buffalo Bills</title>
-    <desc>S26
-Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA.</desc>
+  <programme start="20261215150000 -0300" stop="20261215160000 -0300" channel="1139277">
+    <title>Programação GETV</title>
+    <desc>Acompanhe a programação do canal.</desc>
   </programme>
-  <programme start="20261214213000 -0300" stop="20261214220500 -0300" channel="31863">
-    <title>Oobah Butler - Trapaças por um Futuro Melhor</title>
-    <desc>S1 E4 — Temporada 1 Episódio 4
-Com o objetivo de ingressar na indústria musical, Oobah descobre que sua melhor chance de emplacar um sucesso em primeiro lugar é por meio de um áudio viral no TikTok. Após unir forças com um compositor, Oobah cria a música "Who's Your Daddy" e inventa uma estrela pop fictícia e mascarada, chamada Nepo, para se passar pelo artista por trás da faixa.</desc>
+  <programme start="20261215140500 -0300" stop="20261215150000 -0300" channel="31863">
+    <title>Cidade de Deus: A Luta Não Para</title>
+    <desc>S2 E6 — Temporada 2 Episódio 6
+Temendo por sua vida, Jerusa entrega provas contra Reginaldo para Berenice. Depois das revelações, Wilson recupera seu lugar no jornal, Leka e Delano fazem as pazes, e os traficantes tentam resgatar Geninho da cadeia.</desc>
   </programme>
-  <programme start="20261214233000 -0300" stop="20261215011500 -0300" channel="631630">
-    <title lang="pt">Paris Saint-Germain x Paris FC</title>
-    <desc lang="pt">Paris Saint-Germain e Paris FC jogam pela 14ª rodada do Primeiro Turno do Campeonato Francês, no Parc des Princes, em Paris, França.</desc>
+  <programme start="20261215233000 -0300" stop="20261216011500 -0300" channel="631630">
+    <title lang="pt">Euroliga de Basquete: Valencia x Dubai</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <length units="minutes">6300</length>
     <previously-shown />
   </programme>
-  <programme start="20261214233000 -0300" stop="20261215011500 -0300" channel="631631">
-    <title lang="pt">Paris Saint-Germain x Paris FC</title>
-    <desc lang="pt">Paris Saint-Germain e Paris FC jogam pela 14ª rodada do Primeiro Turno do Campeonato Francês, no Parc des Princes, em Paris, França.</desc>
+  <programme start="20261215233000 -0300" stop="20261216011500 -0300" channel="631631">
+    <title lang="pt">Euroliga de Basquete: Valencia x Dubai</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <length units="minutes">6300</length>
     <previously-shown />
   </programme>
-  <programme start="20261214230000 -0300" stop="20261215000000 -0300" channel="69257">
+  <programme start="20261215230000 -0300" stop="20261216000000 -0300" channel="69257">
     <title lang="pt">Eu Tenho Fé</title>
     <desc lang="pt">Programa oracional diário ministrado por religiosos, missionários e leigos. A atração conta com a participação do público, que envia intenções e pedidos.</desc>
     <episode-num system="xmltv_ns">2020..</episode-num>
@@ -248773,14 +248772,14 @@ Com o objetivo de ingressar na indústria musical, Oobah descobre que sua melhor
       <value>[AL]</value>
     </rating>
   </programme>
-  <programme start="20261215224400 +0000" stop="20261215230900 +0000" channel="1169249">
-    <title>Todo Mundo Odeia o Chris - T02E05</title>
-    <sub-title>Todo Mundo Odeia Malvo</sub-title>
-    <desc>2006. Chris fica lisonjeado quando Doc finalmente pede que ele cuide da caixa registradora, mas a situação fica realmente ruim quando Chris é assaltado pelo famoso delinquente do bairro, Malvo.
+  <programme start="20261216104300 +0000" stop="20261216110800 +0000" channel="1169249">
+    <title>Todo Mundo Odeia o Chris - T03E12</title>
+    <sub-title>Todo Mundo Odeia O Dia Da Terra</sub-title>
+    <desc>2008. Ao descobrir que sua paixão de longa data, Tasha, gosta de garotos maus, ele decide abrir mão de sua imagem de bom moço para ganhar a garota de seus sonhos.
 Gêneros: Comedy
 Elenco: Tichina Arnold, Chris Rock, Tyler James Williams, Terry Crews, Imani Hakim, Tequan Richmond, Vincent Martella
-Diretor: Debbie Allen</desc>
-    <date>2006</date>
+Diretor: Levine Jerry</desc>
+    <date>2008</date>
     <credits>
       <actor>Tichina Arnold</actor>
       <actor>Chris Rock</actor>
@@ -248789,32 +248788,46 @@ Diretor: Debbie Allen</desc>
       <actor>Imani Hakim</actor>
       <actor>Tequan Richmond</actor>
       <actor>Vincent Martella</actor>
-      <director>Debbie Allen</director>
+      <director>Levine Jerry</director>
     </credits>
-    <icon src="https://images.pluto.tv/episodes/6af717ed33dac2f0d257f87b/thumbnail_1794578427368.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
+    <icon src="https://images.pluto.tv/episodes/6af73401279ae4d93c9f17e1/thumbnail_1794585626781.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
+    <episode-num system="xmltv_ns">2.11</episode-num>
+  </programme>
+  <programme start="20261216105831 +0000" stop="20261216111031 +0000" channel="1169240">
+    <title>Mr. Bean - T03E13</title>
+    <sub-title>Sem combustível</sub-title>
+    <desc>2019. O Mr. Bean está a caminho da praia quando o Mini fica sem gasolina.
+Gêneros: Comedy</desc>
+    <date>2019</date>
+    <credits />
+    <icon src="https://images.pluto.tv/episodes/6a0618e47b310cf6d54d2bc8/thumbnail_1778784485733.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
+    <episode-num system="xmltv_ns">2.12</episode-num>
+  </programme>
+  <programme start="20261216104728 +0000" stop="20261216111628 +0000" channel="1169304">
+    <title>Dora, a Aventureira - T02E05</title>
+    <sub-title>O Brinquedo Perdido</sub-title>
+    <desc>2002. Que barulho é esse? É o brinquedo favorito de Botas. Mas, quando ele o perde, todos nós temos que ir para o Gêiser Grudento para recuperá-lo.
+Gêneros: Children &amp; Family
+Elenco: Valerie, Eric, Walsh, Fernanda, Weiner, Marco, Baronne, Harrison, Ribeiro, Rodrigo
+Diretor: George Chialtas</desc>
+    <date>2002</date>
+    <credits>
+      <actor>Valerie</actor>
+      <actor>Eric</actor>
+      <actor>Walsh</actor>
+      <actor>Fernanda</actor>
+      <actor>Weiner</actor>
+      <actor>Marco</actor>
+      <actor>Baronne</actor>
+      <actor>Harrison</actor>
+      <actor>Ribeiro</actor>
+      <actor>Rodrigo</actor>
+      <director>George Chialtas</director>
+    </credits>
+    <icon src="https://images.pluto.tv/episodes/64edfce5445a8a0013796570/thumbnail.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
     <episode-num system="xmltv_ns">1.4</episode-num>
   </programme>
-  <programme start="20261215225431 +0000" stop="20261215230631 +0000" channel="1169240">
-    <title>Mr. Bean - T02E04</title>
-    <sub-title>Jogo do Coco</sub-title>
-    <desc>2015. O Sr. Bean precisa comprar um copo para o Teddy, mas não tem dinheiro.
-Gêneros: Comedy</desc>
-    <date>2015</date>
-    <credits />
-    <icon src="https://images.pluto.tv/episodes/6a04a2d14a77e2cd15c4f858/thumbnail_1778688722029.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
-    <episode-num system="xmltv_ns">1.3</episode-num>
-  </programme>
-  <programme start="20261215225328 +0000" stop="20261215232228 +0000" channel="1169304">
-    <title>Dora, a Aventureira - T03E17</title>
-    <sub-title>Ajuda, ajuda, ajuda</sub-title>
-    <desc>1. Três dos nossos amigos estão com problemas. O bebê onça está preso numa árvore, Isa ficou presa dentro de um buraco de areia e Benny está preso num balão.
-Gêneros: Children &amp; Family</desc>
-    <date>1</date>
-    <credits />
-    <icon src="https://images.pluto.tv/episodes/65451ea44827fc001ae5a413/thumbnail.jpg?fill=blur&amp;=fill&amp;fm=jpg&amp;h=440&amp;q=75&amp;w=440" />
-    <episode-num system="xmltv_ns">2.16</episode-num>
-  </programme>
-  <programme start="20261214030000 +0000" stop="20261214060000 +0000" channel="227505">
+  <programme start="20261215030000 +0000" stop="20261215060000 +0000" channel="227505">
     <title lang="pt">Programação Esportiva</title>
     <desc lang="pt">
 	 Sinopse não disponível.</desc>
@@ -248963,15 +248976,6 @@ Gêneros: Children &amp; Family</desc>
   <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="1169036">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="1169043">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
-  <programme start="20261214000000 +0000" stop="20261218000000 +0000" channel="1169043">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="1169043">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
   <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="1169044">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
@@ -248997,6 +249001,15 @@ Gêneros: Children &amp; Family</desc>
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
   <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="1169046">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="1169043">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261218000000 +0000" channel="1169043">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="1169043">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
   <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="1169050">
@@ -249053,15 +249066,6 @@ Gêneros: Children &amp; Family</desc>
   <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="2410437">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="570369">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
-  <programme start="20261214000000 +0000" stop="20261218000000 +0000" channel="570369">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="570369">
-    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
-  </programme>
   <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="93892">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
@@ -249069,6 +249073,15 @@ Gêneros: Children &amp; Family</desc>
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
   <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="93892">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261217000000 +0000" channel="570369">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261218000000 +0000" channel="570369">
+    <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261219000000 +0000" channel="570369">
     <title>LS0gWyBubyBwcm9ncmFtbWVzIF0gLS0=</title>
   </programme>
 </tv>

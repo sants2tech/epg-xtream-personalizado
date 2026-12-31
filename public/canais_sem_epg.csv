@@ -1,4 +1,13 @@
 ﻿stream_id;nome_xtream;epg_channel_id;programas
+1166298;BAND BAHIA FHD;band.bahia.br;0
+1166299;BAND BAHIA;band.bahia.br;0
+20522;BAND CAMPINAS HD;band.campinas.br;0
+72575;BAND RS HD;band.rs.br;0
+125439;CARTOON NETWOORK FHD H.265;cartoon.network.br;0
+38015;CARTOON NETWOORK HD ¹;cartoon.network.br;0
+38016;CARTOON NETWOORK HD ²;cartoon.network.br;0
+167984;JOVEM PAN FHD ¹;jovem.pan.news.br;0
+167985;JOVEM PAN HD ¹;jovem.pan.news.br;0
 13071;CINE SKY 01;;0
 13072;CINE SKY 02;;0
 13073;CINE SKY 03;;0
@@ -6,18 +15,70 @@
 227520;CAZÉ TV HD;;0
 245798;CAZÉ TV HD ¹;;0
 245797;CAZE TV FHD;;0
+295700;PARAMOUNT + 5;paramount.plus.1.br;0
+295701;PARAMOUNT + 6;paramount.plus.1.br;0
+295702;PARAMOUNT + 7;paramount.plus.1.br;0
+295703;PARAMOUNT + 8;paramount.plus.1.br;0
+295704;PARAMOUNT + 9;paramount.plus.1.br;0
+292698;PRIME VIDEO 01;prime.video.br;0
+121180;PRIME VIDEO 02;prime.video.br;0
+121216;PRIME VIDEO 03;prime.video.br;0
+121217;PRIME VIDEO 04;prime.video.br;0
+246819;PRIME VIDEO 05;prime.video.br;0
 275100;CANAL GOAT 01;;0
 289540;CANAL GOAT 02;;0
 289541;CANAL GOAT 03;;0
 21022;CULTURA PA;;0
+93902;DISCOVERY HOME & HEALT HD ¹;discovery.home.and.health.br;0
 91400;DISCOVERY TLC FHD H.265;;0
+13511;DISCOVERY TLC;tlc.br;0
+8753;DISCOVERY TLC FHD;tlc.br;0
+8754;DISCOVERY TLC HD;tlc.br;0
 54928;DAZN FHD;DAZN.br;0
 21645;DAZN 2;DAZN.br;0
 20532;EVANGELIZAR HD;Boomerang.br;0
+13522;FOOD NETWOORK;food.network.br;0
+30063;PREMIERE 8 FHD MOSAICO;premiere.8.br;0
+82755;RECORD SP FHD H.265;record.br;0
+9068;RECORD SP FHD;record.br;0
+12888;RECORD SP HD;record.br;0
 38065;RECORD SP HD ¹;;0
+106096;RECORD GOIAS;record.tv.goias.br;0
+106097;RECORD GOIAS HD;record.tv.goias.br;0
+9055;RECORD MINAS;record.tv.minas.br;0
+9054;RECORD MINAS HD;record.tv.minas.br;0
+241952;RECORD BELEM;record.tv.belem.br;0
+291650;RECORD BAHIA HD;record.tv.bahia.br;0
+291649;RECORD BAHIA ¹;record.tv.bahia.br;0
+12988;RECORD BRASILIA HD;record.brasilia.br;0
+241179;RECORD SANTA CATARINA HD;record.news.sc.br;0
+291659;RECORD NSC SANTA CATARINA HD;record.news.sc.br;0
+291660;RECORD SANTA CATARINA HD¹;record.tv.cabralia.br;0
+160052;RECORD RS FHD;record.rs.br;0
+9065;RECORD RS HD;record.rs.br;0
+160053;RECORD RS HD ¹;record.rs.br;0
+225833;RECORD TROPICAL FHD;tv.tropical.hd.record.br;0
 93892;RECORD TV PARANA HD;record.tv.cascavel.br;0
+291656;RECORD SERGIPE - ATALAIA HD;tv.atalaia.br;0
+291658;RECORD TV MINAS HD;record.tv.minas.br;0
+595274;SBT JANGADEIRO FHD;tv.jangadeiro.br;0
+131432;SBT PIAUI HD;sbt.piaui.br;0
+108770;SBT ARATU BAHIA HD;tv.aratu.br;0
+91907;SBT RS HD;sbt.rs.br;0
 88432;SBT PARANA HD;Sbt.br;0
 570369;SPORTV 4 FHD;sportv.4.br;0
+275102;TNT NOVELAS FHD .265;tnt.novelas.br;0
+125444;TOONSCAST;tooncast.br;0
+210171;REDE SUPER HD;rede.super.br;0
+69243;TV DIÁRIO HD;tv.diario.br;0
+107983;NOVELAS GLOBOPLAY FHD H.265;globoplay.novelas.br;0
+13496;NOVELAS GLOBOPLAY;globoplay.novelas.br;0
+43930;NOVELAS GLOBOPLAY ²;globoplay.novelas.br;0
+9215;NOVELAS GLOBOPLAY FHD;globoplay.novelas.br;0
+131428;NOVELAS GLOBOPLAY FHD*;globoplay.novelas.br;0
+9216;NOVELAS GLOBOPLAY HD;globoplay.novelas.br;0
+33453;NOVELAS GLOBOPLAY HD ¹;globoplay.novelas.br;0
+21019;NOVO TEMPO;tv.novo.tempo.br;0
 124550;RIT TV;;0
 339310;JOGOS DE HOJE;;0
 594625;RADIO R&B;;0
@@ -55,6 +116,7 @@
 594657;RADIO Novo Tempo FM;;0
 594658;RADIO GuaÃ­ba FM/AM;;0
 594659;RADIO AtlÃ¢ntida FM;;0
+594660;RADIO Band News FM;band.news.br;0
 594661;RADIO Farroupilha FM/AM;;0
 594662;RADIO GaÃºcha FM/AM;;0
 594663;RADIO Bandeirantes FM/AM;;0
@@ -76,6 +138,7 @@
 594679;Rádio Góspel Campinas;;0
 594680;Udi Jovem Web Rádio;;0
 594681;TOP MUSICAL WEB RADIO;;0
+594682;Rádio Ourem News;record.news.br;0
 594683;Radio Jipuúba - Garrafão do Norte -PA;;0
 594684;Rádio gaúcha AM 600;;0
 594685;Rádio Itatiaia MG;;0
@@ -87,29 +150,47 @@
 594691;Rádio Transamérica SP;;0
 594692;Rádio JB RJ;;0
 594693;Rádio Melodia RJ;;0
+594694;Rádio Capital SP;tv.capital.br;0
 594695;Rádio Clube DF;rede.clube.br;0
 594696;Rádio Sociedade BA;;0
 594697;Rádio Alpha SP;;0
 594698;Rádio Mix SP;;0
+594699;Rádio Aparecida SP;tv.aparecida.br;0
 594700;Rádio Jovem Pan SP;;0
 594701;Rádio Nova Brasil SP;;0
+594702;Rádio Viola PR;rede.vida.br;0
 594703;Rádio GFM BA;;0
+594704;Rádio Metropolitana SP;tv.metropolitana.hd.band.br;0
+594705;Rádio canção Nova SP;cancao.nova.br;0
 594706;Rádio Rock SP;;0
 594707;Rádio Conquista SP;;0
+594708;Rádio Guaíba RS;band.rs.br;0
 594709;Rádio Kiss SP;;0
 594710;Rádio 105 SP;;0
+594711;Rádio Atlântida RS;band.rs.br;0
 594712;Rádio CBN grande Lagos SP;;0
 594713;Rádio Energia Fm SP;;0
 594714;Rádio Liberdade MG;;0
 594715;Radio 98 MG;;0
+594716;Rádio Difusora Pantanal MS;tv.pantanal.br;0
+594717;Rádio Massa SP;rede.massa.hd.sbt.br;0
+594718;Rádio Difusora PB;rede.difusora.br;0
 594719;Rádio Assunção Cearense CE;;0
+594720;Rádio Jangadeiro CE;tv.jangadeiro.br;0
 594721;Rádio Inconfidência MG;;0
+594722;Rádio Senado DF;tv.senado.br;0
+594723;Rádio Pampa RS;tv.pampa.sul.hd.rede.br;0
 594724;Rádio Banda B PR;;0
+594725;Rádio Itapoan BA;record.tv.itapoan.br;0
+594726;Rádio Mirante MA;tv.mirante.sao.luis.br;0
 594727;Rádio Transcontinental SP;;0
 594728;Rádio 90.3 MG;;0
 594729;Rádio Continental RS;;0
+594730;Rádio Gazeta SP;rede.gazeta.br;0
 594731;Rádio Rauland PA;;0
+594732;Rádio Super MG;rede.super.br;0
 594733;Rádio Dom Bosco CE;;0
+594734;Rádio Arapuan PB;tv.arapuan.br;0
 594735;Rádio Cidade Fortaleza CE;;0
 594736;Rádio 89 Fm CE;;0
 594737;Rádio Ouro Verde Capitão Poço;;0
@@ -118,31 +199,43 @@
 594740;Rádio Liderança CE;;0
 594741;Rádio Positivo GO;;0
 594742;Rádio Novas de Paz PE;;0
+594743;Rádio 98 Correio Sat PB;tv.correio.br;0
 594744;Rádio Hot SP;;0
+594745;Rádio Imperial RS;tv.imperial.br;0
+594746;Rádio Super RD SP;rede.super.br;0
 594747;Rádio Liberdade RS;;0
 594748;Rádio Marumby SP;;0
 594749;Rádio SulAmérica Paradiso RJ;;0
+594750;Rádio Tropical SP;tv.tropical.br;0
 594751;Rádio Piatã BA;;0
+594752;Rádio Rio de janeiro RJ;redetv.rio.de.janeiro.br;0
 594753;Rádio Disney SP;;0
 594754;Apenas Acústico;;0
+594755;Web Rádio viva bem;viva.br;0
 594756;Radio nostalgia Toscana italia;;0
 594757;Rádio vfm Portugal;;0
 594758;Rádio WA Argentina;;0
 594759;Antenne Bayern Coffee Music Alemanha;;0
 594760;Aeroporto Internacional do Rio de Janeiro;;0
+594761;Cidade 99.1;tv.cidade.br;0
+594762;Band News  Goiânia;band.news.br;0
 594763;FM o dia;;0
+594764;Rádio gospel capital;rede.gospel.br;0
 594765;Esporte total;;0
 594766;FM flashback;;0
 594767;Rádio carioca RJ;;0
 594768;Rádio Bandeirantes GO;;0
 594769;Nativa FM cuiaba;;0
 594770;Music Five SP;;0
+594771;Rádio cidade verde PI;tv.cidade.verde.br;0
 594772;Rádio evangélica vida RN;;0
 594773;Rádio amor incondicional RJ;;0
 594774;Rádio nova play RJ;;0
 594775;Rádio som jovem.PE;;0
 594776;Rádio melodia RJ;;0
+594777;Rádio futebol interior SP;record.interior.br;0
 594778;Rádio antena 1 SP;;0
+594779;Rádio antena + PR;tv.antena.10.br;0
 594780;Fita Cassete;;0
 594781;Soft radio web DF;;0
 594782;Rádio sem limites gospel RJ;;0
@@ -150,6 +243,8 @@
 594784;Conexão Reggae AM;;0
 594785;Rádio central da mídia PE;;0
 594786;Rádio OpalaRock MG;;0
+594787;Rádio Globo RJ;globo.rj.br;0
+594788;Band FM Bahia;band.bahia.br;0
 594789;Rádio CBN SC;;0
 594790;Rádio Clube PE;rede.clube.br;0
 594791;Jovem Pan MS;;0
@@ -160,7 +255,10 @@
 594796;Jovem Pan AP;;0
 594797;Rádio CBN PE;;0
 594798;Rádio Clube PI;rede.clube.br;0
+594799;Rádio Globo hits SP;globo.sp.br;0
 594800;Rádio novela SP;;0
+594801;Jovem Pan SP;jovem.pan.news.br;0
+594802;Band News RJ;band.news.br;0
 594803;Rádio Nova RJ;;0
 594804;Rádio do K7 RJ;;0
 594805;Rádio JB RJ;;0
@@ -208,48 +306,138 @@
 598883;NBA | League Pass 07;;0
 598882;NBA | League Pass 08;;0
 598881;NBA | League Pass 09;;0
+1164528;PALMEIRAS X GRÊMIO 01 ÁS: 16:00;premiere.clubes.br;0
+1140855;PALMEIRAS X GRÊMIO 02 ÁS: 16:00;premiere.clubes.br;0
+1140854;CRUZEIRO X INTERNACIONAL 01 ÁS: 21:30;premiere.3.br;0
+630868;CRUZEIRO X INTERNACIONAL 02 ÁS: 21:30;premiere.3.br;0
+3086191;PALMEIRAS X MAMELODI SUNDOWNS 01 02 ÁS: 14:00;sportv.br;0
+3086192;PALMEIRAS X MAMELODI SUNDOWNS 01 ÁS: 14:00;globo.sp.br;0
 3086189;REMO X CORINTHIANS 01 ÁS: 21:30;;0
 3086190;REMO X CORINTHIANS 02 ÁS: 21:30;;0
 3086193;VASCO X VITÓRIA 01 ÁS: 21:30;;0
 3086194;VASCO X VITÓRIA 02 ÁS: 21:30;;0
+91906;PALMEIRAS X CORITIBA 01 ÁS: 21:30;premiere.4.br;0
+91905;PALMEIRAS X CORITIBA 02 ÁS: 21:30;globo.sp.br;0
+161323;FLAMENGO X CHAPECOENSE 01 ÁS: 21:30;premiere.clubes.br;0
+161322;FLAMENGO X CHAPECOENSE 02 ÁS: 21:30;premiere.clubes.br;0
+161325;RB BRAGANTINO X FLUMINENSE 01 ÁS: 21:30;prime.video.br;0
+161324;RB BRAGANTINO X FLUMINENSE 02 ÁS: 21:30;prime.video.br;0
+630866;ATHLETICO - PR X SÃO PAULO 01 ÁS: 21:30;premiere.4.br;0
+594008;ATHLETICO - PR X SÃO PAULO 02 ÁS: 21:30;premiere.4.br;0
+592536;BAHIA X ATLÉTICO - MG 01 ÁS: 21:30;premiere.2.br;0
+257414;BAHIA X ATLÉTICO - MG 02 ÁS: 21:30;premiere.2.br;0
+591951;NETFLIX LUTAS;netflix.br;0
+1168922;GLOBO RJ INTER ALTO LITORAL H.265;inter.tv.alto.litoral.globo.br;0
+1168923;GLOBO RJ INTER TV ALTO LITORAL FHD;inter.tv.alto.litoral.globo.br;0
 1168924;GLOBO RJ INTERIOR HD;;0
+1168925;GLOBO RJ PLANÍCIE HD;inter.tv.planicie.tv.globo.br;0
+1168926;GLOBO AMAZONICA MANAUS HD;rede.amazonica.manaus.br;0
+1168928;GLOBO AMAZÔNICA MACAPÁ HD;rede.amazonica.macapaglobo.br;0
 1168929;GLOBO AMAZÔNICA PORTO VELHO FHD;;0
+1168930;GLOBO AMAZÔNICA RIO BRANCO HD;rede.amazonica.rio.branco.br;0
 1168931;GLOBO BOA VISTA RORAIMA HD;;0
+1168932;GLOBO EPTV CENTRAL SÃO CARLOS SP HD;eptv.central.sao.carlos.br;0
+1168933;GLOBO EPTV SUL DE MINAS FHD;eptv.sul.de.minas.br;0
+1168934;GLOBO EPTV SUL DE MINAS HD;eptv.sul.de.minas.br;0
+1168935;GLOBO INTER TV GRANDE MINAS FHD;intertv.grande.minas.br;0
+1168936;GLOBO INTER TV GRANDE MINAS HD;intertv.grande.minas.br;0
+1168937;GLOBO INTER TV GRANDE MINAS HD;intertv.grande.minas.br;0
 1168938;GLOBO MINAS FHD;globo.minas.br;0
 1168939;GLOBO MINAS HD;globo.minas.br;0
 1168940;GLOBO MINAS HD;globo.minas.br;0
+1168941;GLOBO NORDESTE FHD;globo.nordeste.br;0
+1168942;GLOBO NORDESTE HD;globo.nordeste.br;0
+1168943;GLOBO NORDESTE HD;globo.nordeste.br;0
+1168944;GLOBO TV ANHANGUERA GOIÂNIA FHD;tv.anhanguera.goiania.br;0
+1168945;GLOBO TV ANHANGUERA GOIÂNIA HD;tv.anhanguera.goiania.br;0
+1168946;GLOBO TV ANHANGUERA GOIÂNIA HD;tv.anhanguera.goiania.br;0
 1168947;GLOBO TV BELÉM FHD;;0
 1168948;GLOBO TV BELÉM HD;;0
+1168949;GLOBO TV BRASÍLIA FHD;globo.brasilia.br;0
+1168950;GLOBO TV BRASÍLIA HD;globo.brasilia.br;0
+1168951;GLOBO TV CABO BRANCO FHD;tv.cabo.branco.br;0
+1168952;GLOBO TV CABO BRANCO HD;tv.cabo.branco.br;0
 1168953;GLOBO TV GAZETA ALAGOAS FHD;tv.gazeta.al.br;0
 1168954;GLOBO TV GAZETA ALAGOAS HD;tv.gazeta.al.br;0
+1168955;GLOBO TV LIBERAL BELÉM HD;tv.liberal.belem.hd.tv.globo.br;0
+1168956;GLOBO TV LIBERAL BELÉM HD;tv.liberal.belem.hd.tv.globo.br;0
 1168957;GLOBO TV LIBERAL PARAGOMINAS HD;tv.liberal.paragominas.br;0
 1168958;GLOBO TV PORTO VELHO HD;;0
 1168959;TV GAZETA VITÓRIA ES FHD;tv.gazeta.es.br;0
 1168960;TV GAZETA VITÓRIA ES HD;tv.gazeta.es.br;0
 1168961;GLOBO AMAZONICA RO H.265;rede.amazonica.rondonia.br;0
 1168962;GLOBO AMAZÔNICA CRUZEIRO ACRE H.265;rede.amazonica.acre.br;0
+1168963;GLOBO BAHIA SANTA CRUZ H.265;globo.tv.bahia.br;0
+1168964;GLOBO BAHIA VDC H.265;globo.tv.bahia.br;0
 1168965;GLOBO CACOAL H.265;;0
+1168966;GLOBO CENTRO AMERICA H.265;tv.centro.america.br;0
+1168967;GLOBO CENTRO AMERICA HD;tv.centro.america.br;0
+1168968;GLOBO CENTRO AMERICA HD;tv.centro.america.br;0
 1168969;GLOBO DIVINÓPOLIS HD;;0
 1168970;GLOBO EPTV CAMPINAS FHD;eptv.campinas.e.regiao.br;0
 1168971;GLOBO EPTV CAMPINAS HD;eptv.campinas.e.regiao.br;0
 1168972;GLOBO EPTV CAMPINAS HD;eptv.campinas.e.regiao.br;0
 1168973;GLOBO EPTV RIBEIRÃO PRETO HD;eptv.ribeirao.preto.br;0
 1168974;GLOBO INTEGRAÇÃO UBERLÂNDIA HD;tv.integracao.uberlandia.br;0
+1168975;GLOBO INTER CABUGI FHD;tv.inter.cabugi.hd.tv.globo.br;0
+1168976;GLOBO INTER CABUGI RN HD;tv.inter.cabugi.hd.tv.globo.br;0
 1168978;GLOBO INTER PT HD;globo.tv.internacional.br;0
+1168979;GLOBO INTER TV CORONEL FABRICIANO HD;tv.integracao.hd.tv.globo.br;0
 1168980;GLOBO INTER TV COSTA BRANCA HD;intertv.costa.branca.br;0
+1168981;GLOBO INTER TV DOS VALES FHD;inter.tv.dos.vales.br;0
+1168982;GLOBO INTER TV DOS VALES HD;inter.tv.dos.vales.br;0
+1168983;GLOBO INTER TV GOVERNADOR VALADARES HD;inter.tv.dos.vales.br;0
 1168984;GLOBO NACIONAL FHD;;0
+1168985;GLOBO NOW;globo.br;0
+1168986;GLOBO NSC CENTRO OESTE FHD;nsc.tv.centro.oeste.tv.globo.br;0
+1168987;GLOBO NSC FLORIANÓPOLIS FHD;nsc.tv.florianopolis.tv.globo.br;0
+1168988;GLOBO NSC FLORIANÓPOLIS HD;nsc.tv.florianopolis.tv.globo.br;0
+1168989;GLOBO NSC FLORIANÓPOLIS HD;nsc.tv.florianopolis.tv.globo.br;0
+1168990;GLOBO NSC TV BLUMENAU FHD;nsc.tv.blumenau.tv.globo.br;0
+1168991;GLOBO NSC TV BLUMENAU HD;nsc.tv.blumenau.tv.globo.br;0
+1168992;GLOBO NSC TV CHAPECÓ FHD;nsc.tv.chapeco.tv.globo.br;0
+1467069;GLOBO NSC TV CHAPECÓ HD;nsc.tv.chapeco.tv.globo.br;0
+1168993;GLOBO NSC TV CRICIÚMA FHD;nsc.tv.criciuma.tv.globo.br;0
+1168994;GLOBO NSC TV JOINVILLE FHD;nsc.tv.joinville.tv.globo.br;0
 1168995;GLOBO RBS PASSO FUNDO HD;;0
 1168996;GLOBO RBS SANTA CRUZ FHD;rbs.tv.santa.cruz.do.sul.br;0
 1168997;GLOBO RBS SANTA CRUZ HD;rbs.tv.santa.cruz.do.sul.br;0
 1168998;GLOBO RBS TV CAXIAS DO SUL HD;rbs.tv.caxias.do.sul.br;0
 1168999;GLOBO RBS TV CRUZ ALTA HD;rbs.tv.cruz.alta.br;0
+1169000;GLOBO RBS TV ERECHIM HD;rbs.tv.erechim.tv.globo.br;0
+1169001;GLOBO RBS TV PELOTAS FHD;rbs.tv.pelotas.tv.globo.br;0
+1169002;GLOBO RBS TV PORTO ALEGRE FHD;rbs.tv.porto.alegre.br;0
+1169003;GLOBO RBS TV PORTO ALEGRE HD;rbs.tv.porto.alegre.br;0
 1169004;GLOBO RBS TV SANTA MARIA HD;rbs.tv.santa.maria.br;0
+1169005;GLOBO RBS TV SANTA ROSA HD;rbs.tv.santa.rosa.tv.globo.br;0
+1169006;GLOBO RBS TV URUGUAIANA HD;rbs.tv.uruguaiana.br;0
+1169007;GLOBO RPC CASCAVEL HD;tv.globo.rpc.cascavel.br;0
+1169008;GLOBO RPC CURITIBA FHD;globo.rpc.br;0
+1169009;GLOBO RPC CURITIBA HD;globo.rpc.br;0
+1169010;GLOBO RPC CURITIBA HD;globo.rpc.br;0
+1169011;GLOBO RPC FOZ DO IGUAÇU FHD;rpc.foz.do.iguacu.hd.tv.globo.br;0
+1169012;GLOBO RPC GUARAPUAVA HD;rpc.guarapuava.hd.tv.globo.br;0
 1169013;GLOBO RPC LONDRINA HD;rpc.londrina.br;0
+1169014;GLOBO RPC MARINGÁ FHD;rpc.maringa.br;0
+1169015;GLOBO RPC MARINGÁ HD;rpc.maringa.br;0
+1169016;GLOBO RPC PARANAVAÍ HD;rpc.paranavai.br;0
+1169017;GLOBO RPC PONTA GROSSA FHD;rpc.ponta.grossa.br;0
+1169018;GLOBO RPC PONTA GROSSA HD;rpc.ponta.grossa.br;0
+1169019;GLOBO RPC PONTA GROSSA HD;rpc.ponta.grossa.br;0
 1169020;GLOBO SÃO JOSÉ DO RIO PRETO HD;tv.tem.sao.jose.do.rio.preto.br;0
 1169021;GLOBO SÃO JOSÉ DO RIO PRETO HD;tv.tem.sao.jose.do.rio.preto.br;0
 1169022;GLOBO TAPAJÓS PA HD;tv.tapajos.br;0
 1169023;GLOBO TAPAJÓS SANTARÉM HD;tv.tapajos.br;0
+1169024;GLOBO TV ALVORADA DO SUL HD;tv.alvorada.do.sul.br;0
 1169025;GLOBO TV ANHANGUERA TOCANTINS HD;tv.anhanguera.tocantins.br;0
+1169026;GLOBO TV ASA BRANCA FHD;tv.asa.branca.br;0
+1169027;GLOBO TV BAHIA FHD;globo.tv.bahia.br;0
+1169028;GLOBO TV BAHIA HD;globo.tv.bahia.br;0
+1169029;GLOBO TV BAHIA HD;globo.tv.bahia.br;0
+1169030;GLOBO TV CLUBE PIAUÍ FHD;tv.mirante.hd.tv.globo.br;0
+1169031;GLOBO TV CLUBE PIAUÍ HD;tv.mirante.hd.tv.globo.br;0
+1169032;GLOBO TV DIÁRIO HD;tv.diario.br;0
+1169033;GLOBO TV DIÁRIO MOGI DAS CRUZES HD;tv.diario.mogi.das.cruzes.br;0
 1169034;GLOBO TV FRONTEIRA PAULISTA HD;globo.tv.fronteira.president.br;0
 1169035;GLOBO TV GAZETA ES HD;tv.gazeta.es.br;0
 1169036;GLOBO TV GUAJARÁ MIRIM HD;tv.guajaramirim.br;0
@@ -263,20 +451,54 @@
 1169044;GLOBO TV INTEGRAÇÃO UBERLÂNDIA HD;tv.integracao.uberlandia.br;0
 1169045;GLOBO TV ITACOTIARA HD;tv.itacoatiara.br;0
 1169046;GLOBO TV JI-PARANA HD;tv.jiparana.br;0
+1169047;GLOBO TV LIBERAL ALTAMIRA HD;tv.liberal.belem.hd.tv.globo.br;0
+1169048;GLOBO TV LIBERAL CASTANHAL HD;tv.liberal.castanhalglobo.br;0
 1169049;GLOBO TV LIBERAL MARABÁ HD;;0
 1169050;GLOBO TV LIBERAL PARAUABEBAS HD;tv.liberal.parauapebas.br;0
 1169051;GLOBO TV LIBERAL REDENÇÃO HD;tv.liberal.redencao.br;0
 1169052;GLOBO TV MIRANTE BALSAS HD;;0
 1169053;GLOBO TV MIRANTE COCAIS FHD;tv.mirante.cocais.br;0
 1169054;GLOBO TV MIRANTE COCAIS HD;tv.mirante.cocais.br;0
+1169055;GLOBO TV MIRANTE IMPERATRIZ HD;tv.mirante.imperatriz.br;0
+1169056;GLOBO TV MIRANTE SÃO LUIS FHD;tv.mirante.sao.luis.br;0
+1169057;GLOBO TV MIRANTE SÃO LUIS HD;tv.mirante.sao.luis.br;0
 1169058;GLOBO TV MORENA CORUMBÁ HD;tv.morena.corumba.br;0
+1169059;GLOBO TV MORENA FHD;tv.morena.br;0
+1169060;GLOBO TV MORENA HD;tv.morena.br;0
+1169061;GLOBO TV MORENA PONTAPORÃ HD;tv.morena.ponta.pora.hd.tv.globo.br;0
+1169062;GLOBO TV MORENA HD;tv.morena.br;0
 1169063;GLOBO TV OESTE HD;;0
+1169064;GLOBO TV PARAIBA HD;tv.paraiba.br;0
 1169065;GLOBO TV PARINTINS HD;tv.parintins.br;0
+1169066;GLOBO TV RBS BAGÉ HD;rbs.tv.bage.globo.br;0
+1169067;GLOBO TV RECIFE FHD;tv.globo.recife.br;0
+1169068;GLOBO TV RECIFE HD;tv.globo.recife.br;0
+1169069;GLOBO TV RIO SUL HD;tv.rio.sul.br;0
+1169070;GLOBO TV RIO SUL HD;tv.rio.sul.br;0
+1169071;GLOBO TV SERGIPE FHD;tv.sergipe.br;0
+1169072;GLOBO TV SERGIPE HD;tv.sergipe.br;0
 1169073;GLOBO TV SERRA MAR HD;;0
+1169074;GLOBO TV SUBAÉ BA HD;tv.subae.br;0
+1169075;GLOBO TV SUDOESTE FHD;tv.sudoeste.br;0
 1169076;GLOBO TV SÃO FRANCISCO HD;;0
+1169077;GLOBO TV TEM ITAPETININGA HD;tv.tem.itapetininga.br;0
+2408947;GLOBO TV TEM SOROCABA FHD;tv.tem.sorocaba.br;0
+1169078;GLOBO TV TEM SOROCABA HD;tv.tem.sorocaba.br;0
 1169079;GLOBO TV TEM TAUBATÉ HD;;0
+1169080;GLOBO TV TRIBUNA SANTOS HD;tv.tribuna.santos.br;0
+1169081;GLOBO TV VANGUARDA SJC FHD;tv.vanguarda.br;0
+1169082;GLOBO TV VANGUARDA SJC HD;tv.vanguarda.br;0
+1169083;GLOBO TV VANGUARDA TTE HD;tv.vanguarda.taubate.br;0
+1169084;GLOBO TV VERDES MARES CARIRI HD;tv.verdes.mares.caririglobo.br;0
+1169085;GLOBO TV VERDES MARES CE FHD;tv.verdes.mares.br;0
+1169086;GLOBO TV VERDES MARES CE HD;tv.verdes.mares.br;0
+1169087;GLOBO TV VERDES MARES CE HD;tv.verdes.mares.br;0
 1169088;GLOBO TV VILHENA HD;;0
 1169089;TV DIÁRIO FORTALEZA HD;;0
+1169091;TV RIO SUL HD;tv.rio.sul.br;0
+1169092;TV TEM BAURU FHD;tv.tem.bauru.br;0
+1169093;TV TEM BAURU HD;tv.tem.bauru.br;0
+1169094;TV TEM BAURU HD;tv.tem.bauru.br;0
 1169095;DISNEY + 01 HD;;0
 1169096;DISNEY + 02 HD;;0
 1169097;DISNEY + 03 HD;;0
@@ -308,6 +530,28 @@
 2474078;HBO MAX 16;;0
 2474079;HBO MAX 17;;0
 2474080;HBO MAX 18;;0
+9446;PLAY BOY FHD;playboy.br;0
+1169310;PREMIUM 01;;0
+1169311;PREMIUM 02;;0
+1169312;PREMIUM 03;;0
+1169315;PREMIUM 06;;0
+1169316;PREMIUM 07;;0
+1169317;PREMIUM 08;;0
+1169318;PREMIUM 09;;0
+1169319;PREMIUM 10;;0
+1169320;PREMIUM 11;;0
+1169321;PREMIUM 12;;0
+1169322;PREMIUM 13;;0
+2410434;XXX: Balkan Erotic FHD;;0
+2410435;XXX: Bang U FHD;;0
+2410436;XXX: Barely Legal TV;;0
+2410437;XXX: Blue Hustler HD;hustler.br;0
+2410438;XXX: Brasileirinhas FHD;sexprive.brasileirinhas.br;0
+2410439;XXX: Brazzers TV Europe FHD;;0
+2410440;XXX: Desire FHD;;0
+2410441;XXX: Dorcel FHD;;0
+2410442;XXX: Dorcel XXX FHD;;0
+2410443;XXX: Ero XXX FHD;;0
 1169265;101 DÁLMATAS;;0
 1169266;3 ESPIÃS DEMAIS;;0
 1169267;3 PALAVRINHAS;;0
@@ -344,6 +588,8 @@
 1169212;BOKU NO HERO ACADEMIA;;0
 1169294;BUBBLE GUPPIES;;0
 1169214;CAVALEIROS DO ZODIACO 1;;0
+1169296;CAVERNA DO DRAGÃAO;canal.do.criador.br;0
+1169215;CAVERNA DO DRAGÃO;canal.do.criador.br;0
 1169216;CHAPOLIN;;0
 1169217;CHAPOLIN COLORADO;;0
 1169218;CHAVES;;0
@@ -367,29 +613,10 @@
 1169307;DUCK TALES OS CAÇADORES DE AVENTURAS;;0
 1169228;EU A PATROA E AS CRIANÇAS 1;;0
 1169230;FAMILIA DINOUSSAUROS;;0
+1169308;FINAL SPACE;space.br;0
 1169309;FORMIGA ATOMICA;;0
 1169231;FORMIGA ATÔMICA;;0
 1169244;OS SIMPSONS;;0
 1169247;PATRULHA CANINA;;0
 1169248;PICA PAU 1;;0
 1169252;UM MALUCO NO PEDAÇO;;0
-1169310;PREMIUM 01;;0
-1169311;PREMIUM 02;;0
-1169312;PREMIUM 03;;0
-1169315;PREMIUM 06;;0
-1169316;PREMIUM 07;;0
-1169317;PREMIUM 08;;0
-1169318;PREMIUM 09;;0
-1169319;PREMIUM 10;;0
-1169320;PREMIUM 11;;0
-1169321;PREMIUM 12;;0
-1169322;PREMIUM 13;;0
-2410434;XXX: Balkan Erotic FHD;;0
-2410435;XXX: Bang U FHD;;0
-2410436;XXX: Barely Legal TV;;0
-2410437;XXX: Blue Hustler HD;hustler.br;0
-2410439;XXX: Brazzers TV Europe FHD;;0
-2410440;XXX: Desire FHD;;0
-2410441;XXX: Dorcel FHD;;0
-2410442;XXX: Dorcel XXX FHD;;0
-2410443;XXX: Ero XXX FHD;;0
